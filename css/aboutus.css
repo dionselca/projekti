@@ -1,0 +1,280 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+    line-height:1.6;
+}
+
+/* Navbar */
+.navbar{
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+.logo-yellow{
+    color:gold;
+}
+
+.logo-white{
+    color:white;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+    color:gold;
+}
+
+/* Hero */
+.about-hero{
+    min-height:50vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:80px 20px;
+    background:linear-gradient(135deg,#000,#111,#1a1a1a);
+}
+
+.hero-content h1{
+    font-size:60px;
+    color:gold;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    max-width:800px;
+    margin:auto;
+    color:#ccc;
+    font-size:20px;
+}
+
+/* About Section */
+.about-section{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.about-section h2{
+    color:gold;
+    font-size:42px;
+    margin-bottom:25px;
+}
+
+.about-section p{
+    max-width:900px;
+    margin:15px auto;
+    color:#d6d6d6;
+    font-size:18px;
+}
+
+/* Mission */
+.mission-section{
+    padding:80px 10%;
+    text-align:center;
+    background:#0d0d0d;
+}
+
+.mission-section h2{
+    color:gold;
+    font-size:42px;
+    margin-bottom:25px;
+}
+
+.mission-section p{
+    max-width:900px;
+    margin:auto;
+    color:#d6d6d6;
+    font-size:18px;
+}
+
+/* Statistics */
+.stats-section{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:80px 10%;
+}
+
+.stat-card{
+    width:260px;
+    padding:35px;
+    background:#111;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-10px);
+}
+
+.stat-card h3{
+    color:gold;
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    color:#ccc;
+}
+
+/* Team */
+.team-section{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.team-section h2{
+    color:gold;
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+.team-grid{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.team-card{
+    width:280px;
+    padding:35px 25px;
+    background:#111;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.team-card:hover{
+    transform:translateY(-10px);
+}
+
+.team-card h3{
+    color:gold;
+    margin-bottom:10px;
+    font-size:32px;
+}
+
+.team-card p{
+    color:#ddd;
+}
+
+/* Why Us */
+.why-us{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.why-us h2{
+    color:gold;
+    font-size:50px;
+    margin-bottom:50px;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.feature-card{
+    width:300px;
+    background:#111;
+    padding:35px 25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+}
+
+.feature-card h3{
+    color:gold;
+    margin-bottom:15px;
+}
+
+.feature-card p{
+    color:#ddd;
+}
+
+/* Footer */
+footer{
+    background:#000;
+    text-align:center;
+    padding:50px 20px;
+    margin-top:50px;
+}
+
+footer h3{
+    color:gold;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#ccc;
+    margin:8px 0;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .hero-content h1{
+        font-size:40px;
+    }
+
+    .hero-content p{
+        font-size:17px;
+    }
+
+    .about-section h2,
+    .mission-section h2,
+    .team-section h2{
+        font-size:34px;
+    }
+
+    .why-us h2{
+        font-size:38px;
+    }
+}
